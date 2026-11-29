@@ -1,5 +1,5 @@
 # bump: memcached-version /MEMCACHED_VERSION="(.*)"/ https://github.com/memcached/memcached.git|semver:*
-MEMCACHED_VERSION="1.6.45"
+MEMCACHED_VERSION="1.6.46"
 
 ###
 ### Build control file for the memcached port
